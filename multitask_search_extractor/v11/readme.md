@@ -1,4 +1,4 @@
-# Open-Vocabulary Search Query Extractor v10.0
+# Open-Vocabulary Search Query Extractor v11.0
 
 **Compositional Character-Context Model** による自然文検索クエリ構造化・意味ベクトル抽出モデル（`multitask_search_v10_0`）の技術ドキュメントです。
 
