@@ -1,6 +1,6 @@
 # Open-Vocabulary Search Query Extractor v11.0
 
-**Compositional Character-Context Model** による自然文検索クエリ構造化・意味ベクトル抽出モデル（`multitask_search_v10_0`）の技術ドキュメントです。
+**Compositional Character-Context Model** による自然文検索クエリ構造化・意味ベクトル抽出モデル（`multitask_search_v11_0`）の技術ドキュメントです。
 
 本モデルは、単語辞書への登録やサブワード語彙の丸暗記に頼らず、**文字列の局所構造（5文字窓ハッシュ）・字種特徴・文脈的自己注意機構**の組み合わせによって、未知語や未知複合語（OOV: Out-Of-Vocabulary）の役割区間（Span）と意味表現を推定します。
 
