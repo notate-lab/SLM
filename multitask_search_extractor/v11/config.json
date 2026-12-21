@@ -1,0 +1,38 @@
+{
+  "model": "multitask_search_v11_0",
+  "max_seq_len": 128,
+  "context_ngram_buckets": 4096,
+  "context_ngram_window": 5,
+  "representation": "character_id + char_type + local_5gram_hash",
+  "embedding_objective": "VICReg: char-mask view + document co-occurrence view",
+  "roles": {
+    "1": "must",
+    "2": "not",
+    "3": "author",
+    "4": "time",
+    "5": "amount"
+  },
+  "tags": [
+    "sharepoint",
+    "teams",
+    "fileserver",
+    "database",
+    "ext_pdf",
+    "ext_excel",
+    "ext_word",
+    "urgent"
+  ],
+  "inputs": [
+    "input_ids",
+    "char_types",
+    "char_context_ids"
+  ],
+  "outputs": [
+    "span_logits",
+    "embedding",
+    "tag_logits"
+  ],
+  "tag_index": "tag_index.json",
+  "tag_threshold": 0.925,
+  "tag_embedding_query": "{term}を探して"
+}
